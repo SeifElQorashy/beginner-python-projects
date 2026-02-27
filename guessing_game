@@ -1,0 +1,23 @@
+# guessing game!
+# this project needs improvement, but this will help you improve!
+from random import randint;
+guessed = False;
+number = randint(0, 100);
+guesses = 0
+while not guessed:
+    ans = input("try to guess the correct number! ");
+    
+    guesses +=1;
+
+    if int(ans) == number: 
+        print("YOU GUESSED RIGHT!");
+        
+        print("it took { } guesses to get it right!".format(guesses));
+        break
+    elif int(ans) < number:
+        print ("the number is bigger than the guessed number");
+    elif int(ans) > number:
+        print ("the number is lower than the guessed number");
+        
+    else:
+        print("what are you typing? you high bro?");
